@@ -76,7 +76,7 @@ Bentuk Save dari local disimpan di cloud menggunakan firebase, diperlukan packag
 Analytics memiliki Events dan User Properties. Event digunakan sebagai data atau history ketika player melakukan suatu hal yang memiliki insight untuk developer, misalnya ketika player melakukan level up, unlock sebuah fitur, mendapatkan sebuah item, dan lain sebagainya tergantung keperluan developer. Sedangkan User Properties merupakan properti atau atribut yang melekat pada player selama progress player memainkan game tersebut dan lebih sering ditembakkan, tidak seperti event yang hanya sesekali. Misalnya jumlah gold yang dimiliki, atau total spending gold player tersebut. User Property dapat dijadikan sebagai filter report data analytics.
 # **4 Technical Design**
 ## ***4.1 Class Diagram***
-![](https://raw.githubusercontent.com/thellost/Incremental-Game-Zidan/main/Wiki/Class%20Diagram.png)
+![](https://raw.githubusercontent.com/thellost/Incremental-Game-Zidan/main/Wiki/Class.png)
 ## ***4.2 Activity Diagram***
 ![](https://raw.githubusercontent.com/thellost/Incremental-Game-Zidan/main/Wiki/Activity%20Diagram.png)
 
