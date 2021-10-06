@@ -62,20 +62,23 @@ Menggunakan coroutine , dimana parameter coroutine adalah fungsi coroutine itu s
 Menggunakan variabel yang di gunakan untuk timer setiap detik, ketika timer lebih dari 1 maka execute fungsi penambahan gold, penambahan timer berada di fungsi onUpdate sebuah script
 ### **3.1.3 Solusi Yang Dipilih**
 Implementasi yang paling mudah di gunakan adalah menggunakan solusi 2 yaitu menggunakan variabel , dengan itu kita bisa dengan mudah mengatur fungsi yang berjalan
+
 ## ***3.2 Local Load And Save***
 ### **3.2.1 Solusi 1**
 Menggunakan serialisasi berbentuk JSON pada sebuah script sehingga bisa menyimpan value - value yang penting untuk digunakan,  value akan menggunakan System.Serializable agar object nantinya dapat di-serialize menjadi string untuk disimpan dan kemudian di-deserialize kembali menjadi object untuk di-load.
+
 ## ***3.3 Cloud Load And Save***
 ### **3.3.1 Solusi 1**
 Bentuk Save dari local disimpan di cloud menggunakan firebase, diperlukan package firebase yang dapat kita download di firebase yang kita register, kemudian menggunakan api yang ada dapat retrieve data sesuai dengan id device user
+
 ## ***3.4 Using Firebase Event Analytic***
 ### **3.4.1 Solusi 1**
 Analytics memiliki Events dan User Properties. Event digunakan sebagai data atau history ketika player melakukan suatu hal yang memiliki insight untuk developer, misalnya ketika player melakukan level up, unlock sebuah fitur, mendapatkan sebuah item, dan lain sebagainya tergantung keperluan developer. Sedangkan User Properties merupakan properti atau atribut yang melekat pada player selama progress player memainkan game tersebut dan lebih sering ditembakkan, tidak seperti event yang hanya sesekali. Misalnya jumlah gold yang dimiliki, atau total spending gold player tersebut. User Property dapat dijadikan sebagai filter report data analytics.
 # **4 Technical Design**
 ## ***4.1 Class Diagram***
-zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+![](https://raw.githubusercontent.com/thellost/Incremental-Game-Zidan/main/Wiki/Class%20Diagram.png)
 ## ***4.2 Activity Diagram***
-zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+![](https://raw.githubusercontent.com/thellost/Incremental-Game-Zidan/main/Wiki/Activity%20Diagram.png)
 
 # **5 Administrative Data**
 ## ***5.1 Server***
