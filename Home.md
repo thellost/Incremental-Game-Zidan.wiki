@@ -74,6 +74,7 @@ Bentuk Save dari local disimpan di cloud menggunakan firebase, diperlukan packag
 ## ***3.4 Using Firebase Event Analytic***
 ### **3.4.1 Solusi 1**
 Analytics memiliki Events dan User Properties. Event digunakan sebagai data atau history ketika player melakukan suatu hal yang memiliki insight untuk developer, misalnya ketika player melakukan level up, unlock sebuah fitur, mendapatkan sebuah item, dan lain sebagainya tergantung keperluan developer. Sedangkan User Properties merupakan properti atau atribut yang melekat pada player selama progress player memainkan game tersebut dan lebih sering ditembakkan, tidak seperti event yang hanya sesekali. Misalnya jumlah gold yang dimiliki, atau total spending gold player tersebut. User Property dapat dijadikan sebagai filter report data analytics.
+
 # **4 Technical Design**
 ## ***4.1 Class Diagram***
 ![](https://raw.githubusercontent.com/thellost/Incremental-Game-Zidan/main/Wiki/Class.png)
@@ -107,24 +108,16 @@ Analytics memiliki Events dan User Properties. Event digunakan sebagai data atau
 # **6 Reusable Codes**
 ## ***6.1 Modul User Progress Data***
 ### **6.1.1 Description**
-zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+Modul ini digunakan untuk menyimpan data user menjadi string , serta mengubah nya menjadi json , hal ini berguna untuk menyimpan progress user sejauh apa user berada di game
 
 ### **6.1.2 How to Use**
-zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
-
-## **6.2 Modul User Data Manager**
-### ***6.2.1 Description***
-zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
-
-### **6.2.2 How to Use**
-zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+Untuk menggunakan modul ini, perlu ditentukan progress yang ingin disimpan. Kemudian, deklarasi variabel dalam class UserProgressData. Setelah itu, class UserProgressData dapat dipanggil, kemudian buat objek baru dari class tersebut. Objek yang sudah dibuat dapat digunakan sebagai objek yang menampung progress permainan.
 
 ## ***6.3 Modul Analytics***
 ### **6.3.1 Description**
-zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+Event digunakan sebagai data atau history ketika player melakukan suatu hal yang memiliki insight untuk developer, misalnya ketika player melakukan level up, unlock sebuah fitur, mendapatkan sebuah item, dan lain sebagainya tergantung keperluan developer. Sedangkan User Properties merupakan properti atau atribut yang melekat pada player selama progress player memainkan game tersebut dan lebih sering ditembakkan, tidak seperti event yang hanya sesekali.
 
 ### **6.3.2 How to Use**
-zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
-
+Untuk menggunakan modul ini,kita perlu menambahkan fungsi event dan properti ke dalam class AnalyticsManager sehingga event dan property tersebut dapat ditembakkan
 # 7 Other Notes
-*Notes lain yang perlu dicatat dalam project yang ada.*
+-
