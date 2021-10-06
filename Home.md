@@ -99,13 +99,10 @@ Analytics memiliki Events dan User Properties. Event digunakan sebagai data atau
 |DB Username|||
 |DB Password|||
 
-## ***5.3 Other***
-|**Item**|**Value**|**Note**|
+## ***5.3 Firebase***
+|**Package Name**|**Project Number**|**App ID**|
 |---|---|---|
-|Google Store Account|||
-|Apple Developer ID|||
-|Username|||
-|Password|||
+|com.mineversal.incrementalgame|625873415573|1:625873415573:android:f94442bc79e2f06c291a9c|
 
 # **6 Reusable Codes**
 ## ***6.1 Modul User Progress Data***
