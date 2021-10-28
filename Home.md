@@ -82,25 +82,7 @@ Analytics memiliki Events dan User Properties. Event digunakan sebagai data atau
 ![](https://raw.githubusercontent.com/thellost/Incremental-Game-Zidan/main/Wiki/Activity%20Diagram.png)
 
 # **5 Administrative Data**
-## ***5.1 Server***
-|**Item**|**Value**|**Note**|
-|---|---|---|
-|Host IP|||
-|Domain Name|||
-|Username|||
-|Password|||
-
-## ***5.2 Database***
-|**Item**|**Value**|**Note**|
-|---|---|---|
-|Host IP|||
-|Domain Name|||
-|Server Username|||
-|Server Password|||
-|DB Username|||
-|DB Password|||
-
-## ***5.3 Firebase***
+## ***5.1 Firebase***
 |**Package Name**|**Project Number**|**App ID**|
 |---|---|---|
 |com.mineversal.incrementalgame|625873415573|1:625873415573:android:f94442bc79e2f06c291a9c|
