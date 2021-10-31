@@ -46,7 +46,7 @@ Game ini dibuat menggunakan engine Unity berbasis 2D
 |**Sprites**|.png|Image used in game|
 |**Code Script**|.cs|Game script|
 |**Audio (BGM)**|.mp3|Audio for BGM|
-|**Audio (SFX)**|.mp3|Audio for Sound Effects|
+|**Audio (SFX)**|.wav|Audio for Sound Effects|
 
 ## ***2.5 Technical Code***
 ### **2.5.1 Technical Spesification**
