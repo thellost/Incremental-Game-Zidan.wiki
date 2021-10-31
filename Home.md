@@ -81,7 +81,7 @@ Analytics memiliki Events dan User Properties. Event digunakan sebagai data atau
 ## ***4.1 Class Diagram***
 ![](https://raw.githubusercontent.com/thellost/Incremental-Game-Zidan/main/Wiki/Class.png)
 ## ***4.2 Activity Diagram***
-![](https://raw.githubusercontent.com/thellost/Incremental-Game-Zidan/main/Wiki/Activity%20Diagram.png)
+![](https://raw.githubusercontent.com/thellost/Incremental-Game-Zidan/main/Wiki/Activity%20Diagram%20Revisi.png)
 
 # **5 Administrative Data**
 ## ***5.1 Firebase***
